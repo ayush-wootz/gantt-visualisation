@@ -21,7 +21,7 @@
 // and pointing them at services running different code silently breaks approve.
 var GANTT_CONFIG = {
   SCHEDULE_URL:    'https://glide-gantt-ai-scheduler.onrender.com/schedule',
-  SCHEDULE_SECRET: 'ayush_Wootz_2026',
+  SCHEDULE_SECRET: 'd28310e5077aee0316e2bbc4052bbd7f0cbb1819cf89ff7468bb801cc908d284',
   APPROVE_URL:     'https://glide-gantt-ai-scheduler.onrender.com/approve',
   DISCARD_URL:     'https://glide-gantt-ai-scheduler.onrender.com/discard',
 };
